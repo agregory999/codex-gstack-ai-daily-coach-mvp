@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Daily Coach</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1>Lesson of the Day</h1>
+      <p id="status">Loading...</p>
+      <h2 id="title"></h2>
+      <section>
+        <h3>What You'll Learn</h3>
+        <p id="learning-abstract"></p>
+      </section>
+      <section>
+        <h3>Distilled Insights</h3>
+        <ul id="distilled-points"></ul>
+      </section>
+      <section>
+        <h3>Deep Dive Links</h3>
+        <ul id="deep-dive-links"></ul>
+      </section>
+      <h3>Steps</h3>
+      <ul id="steps"></ul>
+      <section id="trust" class="trust"></section>
+      <div class="actions">
+        <button id="retry" type="button">Retry</button>
+        <button id="random-previous" type="button">Random Previous Lesson</button>
+      </div>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

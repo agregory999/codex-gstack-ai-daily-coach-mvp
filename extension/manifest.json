@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "AI Daily Coach",
+  "version": "0.1.0",
+  "description": "Lesson of the Day with cache fallback and trust card.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "https://objectstorage.us-ashburn-1.oraclecloud.com/*"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ai-daily-coach-extension",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "vitest": "^2.0.5",
+    "jsdom": "^24.1.0"
+  }
+}

@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Runtime artifacts
+data/
+extension/test-results/
+playwright-report/
+
+# Build metadata
+*.egg-info/
+
+# Test cache
+.pytest_cache/
